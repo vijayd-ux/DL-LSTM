@@ -290,29 +290,8 @@ for w_id, true_tag, pred_tag in zip(X_test[i], y_test[i], preds):
 
 Name: VIJAY D              
 Register Number: 212225230300  
-Word            True       Pred
-----------------------------------------
-A               O          O
-total           O          O
-of              O          O
-25              O          O
-were            O          O
-tried           O          O
-in              O          O
-absentia        O          O
-,               O          O
-while           O          O
-14              O          O
-others          O          O
-have            O          O
-died            O          O
-since           O          O
-the             O          O
-trial           O          O
-began           O          O
-in              O          O
-1994            B-tim      O
-.               O          O
+<img width="240" height="295" alt="image" src="https://github.com/user-attachments/assets/3e1de12f-5cb7-4419-80fd-51a152641b8f" />
+
 
 ## RESULT
 Thus, Named Entity Recognition was successfully performed using a Bidirectional LSTM model to identify and classify named entities in sentences.
